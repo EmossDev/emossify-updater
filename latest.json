@@ -1,0 +1,15 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "url": "https://raw.githubusercontent.com/EmossDev/emossify-updater/main/releases/Emossify-1.1.0.apk",
+  "size": 2132055,
+  "sha256": "2cac59c57d67e1bbac8a9f82b684380443070ba6afa1bcb91b6c5389087c9b87",
+  "fileName": "Emossify-1.1.0.apk",
+  "notes": [
+    "Mini çalar artık şarkı çalmasa veya uygulama yeniden açılsa bile görünür; son çalınan parçayı hatırlar.",
+    "Uygulama içi güncelleme ekranı eklendi: yeni sürümü denetle, indir, SHA-256 ile doğrula ve kur.",
+    "Ana ekranda yeni sürüm şeridi ve Ayarlar'da güncelleme durumu gösterilir.",
+    "Güncelleme APK'ları EmossDev/emossify-updater deposundan yayınlanır."
+  ],
+  "publishedAt": "2026-12-23T01:26:49Z"
+}
