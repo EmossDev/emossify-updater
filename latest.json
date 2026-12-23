@@ -1,15 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "url": "https://raw.githubusercontent.com/EmossDev/emossify-updater/main/releases/Emossify-1.1.1.apk",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "url": "https://raw.githubusercontent.com/EmossDev/emossify-updater/main/releases/Emossify-1.1.2.apk",
   "size": 2132055,
-  "sha256": "37382c37b45169e4b58f26a234d63a7b115852f03812e6f0ff87133845533038",
-  "fileName": "Emossify-1.1.1.apk",
+  "sha256": "73ced539c7fd9b9c9e8c86bbc1d1121cf1cd7eefd3e0c12a781d7736114c9846",
+  "fileName": "Emossify-1.1.2.apk",
   "notes": [
-    "İndirme kuyruğu 100+ şarkıda takılmayacak şekilde hızlandırıldı: kuyruk arka planda kaydediliyor, toplu ekleme ve artımlı kart güncellemeleri kullanılıyor.",
-    "Şimdi Çalıyor ekranı ve kalıcı mini çalar yeniden tasarlandı.",
-    "YouTube arama/indirme yolları kaldırıldı; ses kaynağı yalnızca SoundCloud. Spotify Web API'si DRM nedeniyle ham ses vermez; eşleşmeyen şarkılar gerçek hata mesajıyla gösterilir.",
-    "Ayarlar'a ses kaynağı bilgilendirmesi eklendi."
+    "Bildirimdeki oynatıcı kontrolleri Spotify gibi ortalanmış ve geniş 5'li düzene kavuşturuldu (karıştır, önceki, oynat/duraklat, sonraki, tekrar).",
+    "Karıştırma ve tekrar durumu bildirimde renkle gösteriliyor; daraltılmış bildirim düzeni sadeleştirildi."
   ],
-  "publishedAt": "2026-12-23T05:01:11Z"
+  "publishedAt": "2026-12-23T05:25:40Z"
 }
